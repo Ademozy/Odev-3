@@ -1,0 +1,16 @@
+(venv) PS C:\Users\adom4\Desktop\odev3_taslak> python -m pytest -v
+============================================================================================= test session starts ==============================================================================================
+platform win32 -- Python 3.14.2, pytest-8.4.2, pluggy-1.7.0 -- C:\Users\adom4\Desktop\odev3_taslak\venv\Scripts\python.exe
+cachedir: .pytest_cache
+django: version: 5.2.19, settings: obs_project.settings (from ini)
+rootdir: C:\Users\adom4\Desktop\odev3_taslak
+configfile: pytest.ini
+testpaths: tests
+plugins: django-4.14.0
+collected 3 items
+
+tests/test_functional.py::StudentSearchFunctionalTests::test_s1_initial_page_renders_form_and_prompt_without_result_card PASSED                                                                           [ 33%]
+tests/test_views.py::test_s1_page_heading PASSED                                                                                                                                                          [ 66%]
+tests/test_views.py::test_s1_initial_page_elements PASSED                                                                                                                                                 [100%]
+
+============================================================================================== 3 passed in 2.75s ===============================================================================================

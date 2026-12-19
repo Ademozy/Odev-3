@@ -2,9 +2,95 @@
 <html lang="tr">
 <head>
     <meta charset="utf-8">
-    <title>Ödev 3</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Öğrenci Sorgulama</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            background-color: #f4f6f9;
+            color: #1f2937;
+            display: flex;
+            justify-content: center;
+            padding: 3rem 1rem;
+            margin: 0;
+        }
+        .container {
+            background: #ffffff;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            width: 100%;
+            max-width: 440px;
+        }
+        h1 {
+            margin-top: 0;
+            font-size: 1.5rem;
+            color: #111827;
+        }
+        form {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+        }
+        input[type="text"] {
+            flex: 1;
+            padding: 0.6rem 0.75rem;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            font-size: 1rem;
+        }
+        button {
+            padding: 0.6rem 1.1rem;
+            background-color: #2563eb;
+            color: #ffffff;
+            border: none;
+            border-radius: 6px;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #1d4ed8;
+        }
+        #search-message {
+            margin: 0.75rem 0;
+            font-weight: 500;
+            color: #4b5563;
+        }
+        #student-result {
+            margin-top: 1.25rem;
+            padding: 1rem;
+            border: 1px solid #bfdbfe;
+            background-color: #eff6ff;
+            border-radius: 8px;
+        }
+        #student-result p {
+            margin: 0.35rem 0;
+        }
+    </style>
 </head>
 <body>
-    <h1>Başlangıç sayfası</h1>
+    <main class="container">
+        <h1>Öğrenci Sorgulama</h1>
+
+        <form method="get" action="/">
+            <input
+                id="student-no"
+                name="student_no"
+                type="text"
+                placeholder="Örn: 20260001"
+                value="{{ query|default:'' }}"
+            >
+            <button id="search-button" type="submit">Ara</button>
+        </form>
+
+        <p id="search-message">{{ message }}</p>
+
+        {% if student %}
+        <section id="student-result" aria-label="Arama Sonucu">
+            <p><strong>Öğrenci Numarası:</strong> <span id="result-student-no">{{ student.student_no }}</span></p>
+            <p><strong>Ad Soyad:</strong> <span id="result-full-name">{{ student.full_name }}</span></p>
+        </section>
+        {% endif %}
+    </main>
 </body>
 </html>
