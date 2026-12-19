@@ -1,0 +1,63 @@
+(venv) PS C:\Users\adom4\Desktop\odev3_taslak> python -m pytest -v
+================================================= test session starts =================================================
+platform win32 -- Python 3.14.2, pytest-8.4.2, pluggy-1.7.0 -- C:\Users\adom4\Desktop\odev3_taslak\venv\Scripts\python.exe
+cachedir: .pytest_cache
+django: version: 5.2.19, settings: obs_project.settings (from ini)
+rootdir: C:\Users\adom4\Desktop\odev3_taslak
+configfile: pytest.ini
+testpaths: tests
+plugins: django-4.14.0
+collected 3 items
+
+tests/test_functional.py::StudentSearchFunctionalTests::test_s1_initial_page_renders_form_and_prompt_without_result_card FAILED [ 33%]
+tests/test_views.py::test_s1_page_heading FAILED                                                                 [ 66%]
+tests/test_views.py::test_s1_initial_page_elements FAILED                                                        [100%]
+
+====================================================== FAILURES =======================================================
+____________ StudentSearchFunctionalTests.test_s1_initial_page_renders_form_and_prompt_without_result_card ____________
+
+self = <test_functional.StudentSearchFunctionalTests testMethod=test_s1_initial_page_renders_form_and_prompt_without_result_card>
+
+    def test_s1_initial_page_renders_form_and_prompt_without_result_card(self):
+        self.browser.get(f"{self.base_url}/")
+
+        heading = self.wait.until(
+            EC.presence_of_element_located((By.TAG_NAME, "h1"))
+        )
+>       self.assertIn("Öğrenci Sorgulama", heading.text)
+E       AssertionError: 'Öğrenci Sorgulama' not found in 'Başlangıç sayfası'
+
+tests\test_functional.py:44: AssertionError
+________________________________________________ test_s1_page_heading _________________________________________________
+
+client = <django.test.client.Client object at 0x0000015E8FCD3230>
+
+    def test_s1_page_heading(client):
+        response = client.get("/")
+
+        assert response.status_code == 200
+>       assert "Öğrenci Sorgulama" in response.content.decode("utf-8")
+E       assert 'Öğrenci Sorgulama' in '<!doctype html>\n<html lang="tr">\n<head>\n    <meta charset="utf-8">\n    <title>Ödev 3</title>\n</head>\n<body>\n    <h1>Başlangıç sayfası</h1>\n</body>\n</html>\n'
+E        +  where '<!doctype html>\n<html lang="tr">\n<head>\n    <meta charset="utf-8">\n    <title>Ödev 3</title>\n</head>\n<body>\n    <h1>Başlangıç sayfası</h1>\n</body>\n</html>\n' = <built-in method decode of bytes object at 0x0000015E8FC3B9E0>('utf-8')
+E        +    where <built-in method decode of bytes object at 0x0000015E8FC3B9E0> = b'<!doctype html>\n<html lang="tr">\n<head>\n    <meta charset="utf-8">\n    <title>\xc3\x96dev 3</title>\n</head>\n<body>\n    <h1>Ba\xc5\x9flang\xc4\xb1\xc3\xa7 sayfas\xc4\xb1</h1>\n</body>\n</html>\n'.decode
+E        +      where b'<!doctype html>\n<html lang="tr">\n<head>\n    <meta charset="utf-8">\n    <title>\xc3\x96dev 3</title>\n</head>\n<body>\n    <h1>Ba\xc5\x9flang\xc4\xb1\xc3\xa7 sayfas\xc4\xb1</h1>\n</body>\n</html>\n' = <HttpResponse status_code=200, "text/html; charset=utf-8">.content
+
+tests\test_views.py:8: AssertionError
+____________________________________________ test_s1_initial_page_elements ____________________________________________
+
+client = <django.test.client.Client object at 0x0000015E90214A50>
+
+    def test_s1_initial_page_elements(client):
+        response = client.get("/")
+        html = response.content.decode("utf-8")
+
+        assert response.status_code == 200
+>       assert 'id="student-no"' in html
+E       assert 'id="student-no"' in '<!doctype html>\n<html lang="tr">\n<head>\n    <meta charset="utf-8">\n    <title>Ödev 3</title>\n</head>\n<body>\n    <h1>Başlangıç sayfası</h1>\n</body>\n</html>\n'
+
+tests\test_views.py:16: AssertionError
+=============================================== short test summary info ===============================================
+FAILED tests/test_functional.py::StudentSearchFunctionalTests::test_s1_initial_page_renders_form_and_prompt_without_result_card - AssertionError: 'Öğrenci Sorgulama' not found in 'Başlangıç sayfası'
+FAILED tests/test_views.py::test_s1_page_heading - assert 'Öğrenci Sorgulama' in '<!doctype html>\n<html lang="tr">\n<head>\n    <meta charset="utf-8">\n    <title>Öd...
+FAILED tests/test_views.py::test_s1_initial_page_elements - assert 'id="student-no"' in '<!doctype html>\n<html lang="tr">\n<head>\n    <meta charset="utf-8">\n    <title>Ödev...
+================================================== 3 failed in 2.85s ==================================================

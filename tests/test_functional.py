@@ -1,15 +1,11 @@
-"""Selenium yaşam döngüsü çatısı; henüz test metodu yoktur.
-
-İlk tarayıcı testinizi bu sınıfa test_ ile başlayan bir metot olarak ekleyiniz.
-Metot yalnızca self alır; pytest fixture parametresi eklemeyiniz.
-Sunucuyu ayrı terminalde başlatınız. pytest sunucuyu kendiliğinden açmaz.
-"""
 import os
 import unittest
 
 import pytest
 from selenium import webdriver
 from selenium.webdriver.chrome.service import Service
+from selenium.webdriver.common.by import By
+from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.support.ui import WebDriverWait
 
 
@@ -39,5 +35,24 @@ class StudentSearchFunctionalTests(unittest.TestCase):
         if hasattr(self, "browser"):
             self.browser.quit()
 
-    # TODO: S1 için ilk test metodunuzu ekleyiniz; sonra akışları genişletiniz.
-    # self.browser, self.wait ve self.base_url hazırlıkta tanımlanır.
+    def test_s1_initial_page_renders_form_and_prompt_without_result_card(self):
+        self.browser.get(f"{self.base_url}/")
+
+        heading = self.wait.until(
+            EC.presence_of_element_located((By.TAG_NAME, "h1"))
+        )
+        self.assertIn("Öğrenci Sorgulama", heading.text)
+
+        student_input = self.browser.find_element(By.ID, "student-no")
+        self.assertEqual(student_input.get_attribute("name"), "student_no")
+        self.assertEqual(student_input.get_attribute("type"), "text")
+        self.assertIsNone(student_input.get_attribute("required"))
+
+        search_button = self.browser.find_element(By.ID, "search-button")
+        self.assertTrue(search_button.is_displayed())
+
+        message = self.browser.find_element(By.ID, "search-message")
+        self.assertEqual(message.text.strip(), "Öğrenci numarası giriniz.")
+
+        result_cards = self.browser.find_elements(By.ID, "student-result")
+        self.assertEqual(len(result_cards), 0)
