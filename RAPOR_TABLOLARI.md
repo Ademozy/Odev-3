@@ -44,17 +44,10 @@ kod incelemesiyle ilişkilendirilir. Eşli çalışmada üyelerin rolleri açık
 
 | Ad soyad | Öğrenci numarası | GitHub kullanıcı adı | Somut katkı | Commit bağlantısı |
 |---|---|---|---|---|
-| Muhammet Furkan Kaplan | 240229023 | fk4pl | S4,S5,S6,S7 | https://github.com/Ademozy/Odev-3/commit/889620dfa42b10d9a7ce9ea9c666958c5ceea49a
-https://github.com/Ademozy/Odev-3/commit/d580675a5c33d5d01ac7545e24fc82223288d5ac
-https://github.com/Ademozy/Odev-3/commit/d8969ad62031b7491608096b57f841766ad5d282 |
-| Berat Eker | 240229087 | berathendrxx | S2 RED,S2 GREEN,S3 | https://github.com/Ademozy/Odev-3/commit/e3f913221eac1e67b7e6c2c1b2e4e43749dfafac
-https://github.com/Ademozy/Odev-3/commit/49dc497eaa0caeef788dc16654cbe4db39bee6ba
-https://github.com/Ademozy/Odev-3/commit/a4fd90bd6b6fd18ff53ab6864a3153ffb2b5fb4a |
-| Ali Can Kumru | 240229069 | lordkoyun | S8,E1 RED,E1 GREEN| https://github.com/Ademozy/Odev-3/commit/cf55d9f1f9e6a2cdb9257d7f02ecbd130ee2371f
-https://github.com/Ademozy/Odev-3/commit/1463aa54fdf5bc20112241aeb86783f475b43229
-https://github.com/Ademozy/Odev-3/commit/5fb5852589388772dabb013114954c83a72e9ad5 |
-| Adem Özyılmaz | 240229047 | Ademozy | S1 RED,S1 GREEN,Rapor | https://github.com/Ademozy/Odev-3/commit/a9ba0c78f7ef933b3184182f7282987bafff896e
-https://github.com/Ademozy/Odev-3/commit/86ac2bb99524a75bea8dd866662a9fbd2212eb5d |
+| Muhammet Furkan Kaplan | 240229023 | fk4pl | S4,S5,S6,S7 | https://github.com/Ademozy/Odev-3/commit/889620dfa42b10d9a7ce9ea9c666958c5ceea49a https://github.com/Ademozy/Odev-3/commit/d580675a5c33d5d01ac7545e24fc82223288d5ac https://github.com/Ademozy/Odev-3/commit/d8969ad62031b7491608096b57f841766ad5d282 |
+| Berat Eker | 240229087 | berathendrxx | S2 RED,S2 GREEN,S3 | https://github.com/Ademozy/Odev-3/commit/e3f913221eac1e67b7e6c2c1b2e4e43749dfafac https://github.com/Ademozy/Odev-3/commit/49dc497eaa0caeef788dc16654cbe4db39bee6ba https://github.com/Ademozy/Odev-3/commit/a4fd90bd6b6fd18ff53ab6864a3153ffb2b5fb4a |
+| Ali Can Kumru | 240229069 | lordkoyun | S8,E1 RED,E1 GREEN| https://github.com/Ademozy/Odev-3/commit/cf55d9f1f9e6a2cdb9257d7f02ecbd130ee2371f https://github.com/Ademozy/Odev-3/commit/1463aa54fdf5bc20112241aeb86783f475b43229 https://github.com/Ademozy/Odev-3/commit/5fb5852589388772dabb013114954c83a72e9ad5 |
+| Adem Özyılmaz | 240229047 | Ademozy | S1 RED,S1 GREEN,Rapor | https://github.com/Ademozy/Odev-3/commit/a9ba0c78f7ef933b3184182f7282987bafff896e https://github.com/Ademozy/Odev-3/commit/86ac2bb99524a75bea8dd866662a9fbd2212eb5d |
 
 
 ![Screenshot](images/uygulama.png)
