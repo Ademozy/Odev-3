@@ -6,7 +6,8 @@ from student_search import find_student
 
 def search(request):
     """Öğrenci numarasına göre arama yapar ve sonucu şablona aktarır."""
-    query = request.GET.get("student_no", "")
+    raw_query = request.GET.get("student_no", "")
+    query = raw_query.strip()
     student = None
 
     if query == "":
