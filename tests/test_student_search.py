@@ -29,3 +29,20 @@ def test_s6_empty_string_returns_none():
     result = find_student(STUDENTS, "")
 
     assert result is None
+
+import copy
+
+
+def test_s8_search_does_not_mutate_source_records_or_order():
+    original_snapshot = copy.deepcopy(STUDENTS)
+
+    first_call = find_student(STUDENTS, "02026004")
+    second_call = find_student(STUDENTS, "02026004")
+
+    assert first_call == {"student_no": "02026004", "full_name": "Oğuz Eren"}
+    assert second_call == first_call
+    assert STUDENTS == original_snapshot
+
+    # Dönen sözlük üzerinde yapılan değişiklik kaynak veriyi etkilememeli
+    first_call["full_name"] = "Değiştirilmiş İsim"
+    assert STUDENTS == original_snapshot
