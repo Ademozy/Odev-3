@@ -34,8 +34,8 @@ sonuçlar yazılır. S1 ve S2 aşağıda yalnız örnek olarak kullanılmıştı
 
 | Senaryo | RED commit bağlantısı ve başarısızlık nedeni | GREEN commit bağlantısı ve sonuç |
 |---|---|---|
-| S1 — örnek | https://github.com/Ademozy/odev3/commit/66126c4247d297714bafd57029c33c017b214a6e — Sayfada henüz "Başlangıç sayfası" yer aldığı ve arama formu ile yönlendirme mesajı bulunmadığı için test_s1_page_heading, test_s1_initial_page_elements ve Selenium testi AssertionError ile başarısız oldu. | https://github.com/Ademozy/odev3/commit/85fa51d0cc6d0d5b6cb404a8a6a80d1b27828d6f — students/views.py ve search.html güncellendi; 3/3 test geçti. |
-| S2 — örnek | https://github.com/Ademozy/odev3/commit/a810ef1b8579cca83ff95342266f55369624919d — find_student fonksiyonu NotImplementedError fırlattığı ve view arama parametresini işlemediği için birim, görünüm ve Selenium testleri başarısız oldu. | https://github.com/Ademozy/odev3/commit/fc65b80aa9d31ef4f71ba95a77e071ba45b57d06 — — student_search.py ve students/views.py geliştirildi; 6/6 test geçti. |
+| S1 — örnek | https://github.com/Ademozy/Odev-3/commit/a9ba0c78f7ef933b3184182f7282987bafff896e — Sayfada henüz "Başlangıç sayfası" yer aldığı ve arama formu ile yönlendirme mesajı bulunmadığı için test_s1_page_heading, test_s1_initial_page_elements ve Selenium testi AssertionError ile başarısız oldu. | https://github.com/Ademozy/Odev-3/commit/86ac2bb99524a75bea8dd866662a9fbd2212eb5d — students/views.py ve search.html güncellendi; 3/3 test geçti. |
+| S2 — örnek | https://github.com/Ademozy/Odev-3/commit/e3f913221eac1e67b7e6c2c1b2e4e43749dfafac — find_student fonksiyonu NotImplementedError fırlattığı ve view arama parametresini işlemediği için birim, görünüm ve Selenium testleri başarısız oldu. | https://github.com/Ademozy/Odev-3/commit/49dc497eaa0caeef788dc16654cbe4db39bee6ba — — student_search.py ve students/views.py geliştirildi; 6/6 test geçti. |
 
 ## 3. Üyeler, GitHub hesapları ve katkılar
 
@@ -44,16 +44,24 @@ kod incelemesiyle ilişkilendirilir. Eşli çalışmada üyelerin rolleri açık
 
 | Ad soyad | Öğrenci numarası | GitHub kullanıcı adı | Somut katkı | Commit bağlantısı |
 |---|---|---|---|---|
-| Muhammet Furkan Kaplan | 240229023 | fk4pl | S4,S5,S6,S7 | https://github.com/Ademozy/Odev-3/commit/889620dfa42b10d9a7ce9ea9c666958c5ceea49a,https://github.com/Ademozy/Odev-3/commit/d580675a5c33d5d01ac7545e24fc82223288d5ac,https://github.com/Ademozy/Odev-3/commit/d8969ad62031b7491608096b57f841766ad5d282 |
-| Berat Eker | 240229087 | berathendrxx | S2 RED,S2 GREEN,S3 | https://github.com/Ademozy/Odev-3/commit/e3f913221eac1e67b7e6c2c1b2e4e43749dfafac,https://github.com/Ademozy/Odev-3/commit/49dc497eaa0caeef788dc16654cbe4db39bee6ba,https://github.com/Ademozy/Odev-3/commit/a4fd90bd6b6fd18ff53ab6864a3153ffb2b5fb4a |
-| Ali Can Kumru | 240229069 | lordkoyun | S8,E1 RED,E1 GREEN| https://github.com/Ademozy/Odev-3/commit/cf55d9f1f9e6a2cdb9257d7f02ecbd130ee2371f,https://github.com/Ademozy/Odev-3/commit/1463aa54fdf5bc20112241aeb86783f475b43229,https://github.com/Ademozy/Odev-3/commit/5fb5852589388772dabb013114954c83a72e9ad5 |
-| Adem Özyılmaz | 240229047 | Ademozy | S1 RED,S1 GREEN,Rapor | https://github.com/Ademozy/Odev-3/commit/a9ba0c78f7ef933b3184182f7282987bafff896e,https://github.com/Ademozy/Odev-3/commit/86ac2bb99524a75bea8dd866662a9fbd2212eb5d |
+| Muhammet Furkan Kaplan | 240229023 | fk4pl | S4,S5,S6,S7 | https://github.com/Ademozy/Odev-3/commit/889620dfa42b10d9a7ce9ea9c666958c5ceea49a
+https://github.com/Ademozy/Odev-3/commit/d580675a5c33d5d01ac7545e24fc82223288d5ac
+https://github.com/Ademozy/Odev-3/commit/d8969ad62031b7491608096b57f841766ad5d282 |
+| Berat Eker | 240229087 | berathendrxx | S2 RED,S2 GREEN,S3 | https://github.com/Ademozy/Odev-3/commit/e3f913221eac1e67b7e6c2c1b2e4e43749dfafac
+https://github.com/Ademozy/Odev-3/commit/49dc497eaa0caeef788dc16654cbe4db39bee6ba
+https://github.com/Ademozy/Odev-3/commit/a4fd90bd6b6fd18ff53ab6864a3153ffb2b5fb4a |
+| Ali Can Kumru | 240229069 | lordkoyun | S8,E1 RED,E1 GREEN| https://github.com/Ademozy/Odev-3/commit/cf55d9f1f9e6a2cdb9257d7f02ecbd130ee2371f
+https://github.com/Ademozy/Odev-3/commit/1463aa54fdf5bc20112241aeb86783f475b43229
+https://github.com/Ademozy/Odev-3/commit/5fb5852589388772dabb013114954c83a72e9ad5 |
+| Adem Özyılmaz | 240229047 | Ademozy | S1 RED,S1 GREEN,Rapor | https://github.com/Ademozy/Odev-3/commit/a9ba0c78f7ef933b3184182f7282987bafff896e
+https://github.com/Ademozy/Odev-3/commit/86ac2bb99524a75bea8dd866662a9fbd2212eb5d |
 
 
 ![Screenshot](images/uygulama.png)
 ![Screenshot](images/S1_RED.png)
 ![Screenshot](images/S1_GREEN.png)
 ![Screenshot](images/toplu_test.png)
+
 
 
 
