@@ -100,3 +100,54 @@ class StudentSearchFunctionalTests(unittest.TestCase):
 
         result_cards = self.browser.find_elements(By.ID, "student-result")
         self.assertEqual(len(result_cards), 0)
+
+    def test_s7_sequential_searches_update_and_clear_result_card(self):
+        self.browser.get(f"{self.base_url}/")
+
+        # 1. Sorgu: 20260001 -> Ada Deniz
+        student_input = self.wait.until(
+            EC.presence_of_element_located((By.ID, "student-no"))
+        )
+        student_input.clear()
+        student_input.send_keys("20260001")
+        self.browser.find_element(By.ID, "search-button").click()
+
+        self.wait.until(
+            EC.text_to_be_present_in_element(
+                (By.ID, "result-student-no"), "20260001"
+            )
+        )
+        self.assertEqual(
+            self.browser.find_element(By.ID, "result-full-name").text.strip(),
+            "Ada Deniz",
+        )
+
+        # 2. Sorgu: 20260002 -> Ege Kaya (sonuç kartı güncellenir)
+        student_input = self.browser.find_element(By.ID, "student-no")
+        student_input.clear()
+        student_input.send_keys("20260002")
+        self.browser.find_element(By.ID, "search-button").click()
+
+        self.wait.until(
+            EC.text_to_be_present_in_element(
+                (By.ID, "result-student-no"), "20260002"
+            )
+        )
+        self.assertEqual(
+            self.browser.find_element(By.ID, "result-full-name").text.strip(),
+            "Ege Kaya",
+        )
+
+        # 3. Sorgu: 99999999 -> Öğrenci bulunamadı ve eski kart kaldırılır
+        student_input = self.browser.find_element(By.ID, "student-no")
+        student_input.clear()
+        student_input.send_keys("99999999")
+        self.browser.find_element(By.ID, "search-button").click()
+
+        self.wait.until(
+            EC.text_to_be_present_in_element(
+                (By.ID, "search-message"), "Öğrenci bulunamadı."
+            )
+        )
+        result_cards = self.browser.find_elements(By.ID, "student-result")
+        self.assertEqual(len(result_cards), 0)
