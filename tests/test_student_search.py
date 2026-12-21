@@ -13,3 +13,8 @@ def test_s3_find_second_student_not_hardcoded():
     result = find_student(STUDENTS, "20260002")
 
     assert result == {"student_no": "20260002", "full_name": "Ege Kaya"}
+
+def test_s4_unknown_student_returns_none():
+    result = find_student(STUDENTS, "99999999")
+
+    assert result is None

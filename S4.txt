@@ -1,0 +1,23 @@
+============================================================================================= test session starts ==============================================================================================
+platform win32 -- Python 3.14.2, pytest-8.4.2, pluggy-1.7.0 -- C:\Users\adom4\Desktop\Odev-3-main\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+django: version: 5.2.19, settings: obs_project.settings (from ini)
+rootdir: C:\Users\adom4\Desktop\Odev-3-main
+configfile: pytest.ini
+testpaths: tests
+plugins: django-4.14.0
+collected 11 items
+
+tests/test_functional.py::StudentSearchFunctionalTests::test_s1_initial_page_renders_form_and_prompt_without_result_card PASSED                                                                           [  9%]
+tests/test_functional.py::StudentSearchFunctionalTests::test_s2_search_valid_student_displays_result_card PASSED                                                                                          [ 18%]
+tests/test_functional.py::StudentSearchFunctionalTests::test_s4_unknown_student_displays_not_found_without_result_card PASSED                                                                             [ 27%]
+tests/test_student_search.py::test_s2_find_first_student_by_exact_number PASSED                                                                                                                           [ 36%]
+tests/test_student_search.py::test_s3_find_second_student_not_hardcoded PASSED                                                                                                                            [ 45%]
+tests/test_student_search.py::test_s4_unknown_student_returns_none PASSED                                                                                                                                 [ 54%]
+tests/test_views.py::test_s1_page_heading PASSED                                                                                                                                                          [ 63%]
+tests/test_views.py::test_s1_initial_page_elements PASSED                                                                                                                                                 [ 72%]
+tests/test_views.py::test_s2_valid_student_search_renders_result_card PASSED                                                                                                                              [ 81%]
+tests/test_views.py::test_s3_second_student_search_renders_ege_kaya PASSED                                                                                                                                [ 90%]
+tests/test_views.py::test_s4_unknown_student_search_shows_not_found_without_card PASSED                                                                                                                   [100%]
+
+============================================================================================== 11 passed in 9.07s ==============================================================================================
