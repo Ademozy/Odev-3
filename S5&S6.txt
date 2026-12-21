@@ -1,0 +1,26 @@
+============================================================================================= test session starts ==============================================================================================
+platform win32 -- Python 3.14.2, pytest-8.4.2, pluggy-1.7.0 -- C:\Users\adom4\Desktop\Odev-3-main\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+django: version: 5.2.19, settings: obs_project.settings (from ini)
+rootdir: C:\Users\adom4\Desktop\Odev-3-main
+configfile: pytest.ini
+testpaths: tests
+plugins: django-4.14.0
+collected 14 items
+
+tests/test_functional.py::StudentSearchFunctionalTests::test_s1_initial_page_renders_form_and_prompt_without_result_card PASSED                                                                           [  7%]
+tests/test_functional.py::StudentSearchFunctionalTests::test_s2_search_valid_student_displays_result_card PASSED                                                                                          [ 14%]
+tests/test_functional.py::StudentSearchFunctionalTests::test_s4_unknown_student_displays_not_found_without_result_card PASSED                                                                             [ 21%]
+tests/test_student_search.py::test_s2_find_first_student_by_exact_number PASSED                                                                                                                           [ 28%]
+tests/test_student_search.py::test_s3_find_second_student_not_hardcoded PASSED                                                                                                                            [ 35%]
+tests/test_student_search.py::test_s4_unknown_student_returns_none PASSED                                                                                                                                 [ 42%]
+tests/test_student_search.py::test_s5_partial_number_returns_none PASSED                                                                                                                                  [ 50%]
+tests/test_student_search.py::test_s6_empty_string_returns_none PASSED                                                                                                                                    [ 57%]
+tests/test_views.py::test_s1_page_heading PASSED                                                                                                                                                          [ 64%]
+tests/test_views.py::test_s1_initial_page_elements PASSED                                                                                                                                                 [ 71%]
+tests/test_views.py::test_s2_valid_student_search_renders_result_card PASSED                                                                                                                              [ 78%]
+tests/test_views.py::test_s3_second_student_search_renders_ege_kaya PASSED                                                                                                                                [ 85%]
+tests/test_views.py::test_s4_unknown_student_search_shows_not_found_without_card PASSED                                                                                                                   [ 92%]
+tests/test_views.py::test_s6_empty_query_shows_prompt_without_result_card PASSED                                                                                                                          [100%]
+
+============================================================================================== 14 passed in 9.15s ==============================================================================================

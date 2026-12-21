@@ -18,3 +18,14 @@ def test_s4_unknown_student_returns_none():
     result = find_student(STUDENTS, "99999999")
 
     assert result is None
+
+def test_s5_partial_number_returns_none():
+    result = find_student(STUDENTS, "2026")
+
+    assert result is None
+
+
+def test_s6_empty_string_returns_none():
+    result = find_student(STUDENTS, "")
+
+    assert result is None

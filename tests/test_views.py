@@ -50,3 +50,11 @@ def test_s4_unknown_student_search_shows_not_found_without_card(client):
     assert response.status_code == 200
     assert "Öğrenci bulunamadı." in html
     assert 'id="student-result"' not in html
+
+def test_s6_empty_query_shows_prompt_without_result_card(client):
+    response = client.get("/", {"student_no": ""})
+    html = response.content.decode("utf-8")
+
+    assert response.status_code == 200
+    assert "Öğrenci numarası giriniz." in html
+    assert 'id="student-result"' not in html
