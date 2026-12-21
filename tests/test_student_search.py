@@ -8,3 +8,8 @@ def test_s2_find_first_student_by_exact_number():
     result = find_student(STUDENTS, "20260001")
 
     assert result == {"student_no": "20260001", "full_name": "Ada Deniz"}
+
+def test_s3_find_second_student_not_hardcoded():
+    result = find_student(STUDENTS, "20260002")
+
+    assert result == {"student_no": "20260002", "full_name": "Ege Kaya"}
