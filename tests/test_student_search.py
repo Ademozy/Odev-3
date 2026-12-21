@@ -46,3 +46,10 @@ def test_s8_search_does_not_mutate_source_records_or_order():
     # Dönen sözlük üzerinde yapılan değişiklik kaynak veriyi etkilememeli
     first_call["full_name"] = "Değiştirilmiş İsim"
     assert STUDENTS == original_snapshot
+
+def test_e1_trims_surrounding_whitespace_and_handles_whitespace_only():
+    assert find_student(STUDENTS, "  20260001  ") == {
+        "student_no": "20260001",
+        "full_name": "Ada Deniz",
+    }
+    assert find_student(STUDENTS, "   ") is None
